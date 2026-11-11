@@ -30,3 +30,8 @@ ai-service/.venv
 .claude
 .firebase/*.cache
 ai-service/data/
+
+# local database files
+server/*.db
+server/*.db-wal
+server/*.db-shm
