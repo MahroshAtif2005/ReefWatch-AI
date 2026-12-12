@@ -441,7 +441,6 @@ when it's built in from the start, not bolted on at the end.
 - **No ground-truth validation:** risk scores and alerts are based on NOAA thermal stress thresholds and were not validated against in-water bleaching observations.
 - **Satellite data only:** the system relies on satellite-derived sea surface temperature and Degree Heating Weeks, with no in-situ sensor data.
 - **Prompt-level improvement only:** the self-improvement loop changes prompts, not the underlying model.
-- 
 ---
 
 ## License
