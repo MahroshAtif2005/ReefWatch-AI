@@ -435,6 +435,15 @@ when it's built in from the start, not bolted on at the end.
 
 ---
 
+## Limitations
+
+- **Self-evaluation bias:** Gemini is used both to generate reef assessments and to judge them, so LLM-as-a-Judge scores may be biased toward the model's own style.
+- **No ground-truth validation:** risk scores and alerts are based on NOAA thermal stress thresholds and were not validated against in-water bleaching observations.
+- **Satellite data only:** the system relies on satellite-derived sea surface temperature and Degree Heating Weeks, with no in-situ sensor data.
+- **Prompt-level improvement only:** the self-improvement loop changes prompts, not the underlying model.
+- 
+---
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
